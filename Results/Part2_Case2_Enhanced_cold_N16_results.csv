@@ -1,0 +1,6 @@
+case,topic,fault_prob,run,client,nclients,conns,status,attempts,faults,useful_bytes,payload_bytes,redundant_bytes,wire_bytes,overhead_bytes,seconds,goodput_MBps,wire_MBps
+Case2_Enhanced,elefante,0.001,0,0,1,16,ok,19,3,58509473,58509473,0,58591370,81897,0.596654,93.520,93.651
+Case2_Enhanced,elefante,0.001,1,0,1,16,ok,16,0,58509473,58509473,0,58591221,81748,0.538263,103.665,103.810
+Case2_Enhanced,elefante,0.001,2,0,1,16,ok,19,3,58509473,58509473,0,58591408,81935,0.697109,80.043,80.156
+Case2_Enhanced,elefante,0.001,3,0,1,16,ok,19,3,58509473,58509473,0,58591446,81973,0.560811,99.497,99.636
+Case2_Enhanced,elefante,0.001,4,0,1,16,ok,17,1,58509473,58509473,0,58591271,81798,0.522504,106.791,106.941

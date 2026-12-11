@@ -1,0 +1,53 @@
+# Compiled binaries and object files
+*.o
+*.out
+*.exe
+Part1/server
+Part1/client
+Part2_Case1/server
+Part2_Case1/client
+Part2_Case2/server
+Part2_Case2/client
+Part2_Case2_Enhanced/server
+Part2_Case2_Enhanced/client
+
+# Datasets and archives (e.g., Kaggle Animals-10)
+raw-img/
+Animals-10/
+animals10/
+Dataset*.zip
+*.zip
+*.tar.gz
+
+# Temporary client download directories and session checkpoints
+received/
+out/
+p1out_*/
+p2out_*/
+*.session
+*.session.*
+
+# Logs and generated temporary files
+Results/server_logs/
+*.log
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Editor and OS metadata
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Secrets, credentials, and local environment config
+.env
+.env.*
+*.pem
+*.key
+
+# Excluded submitted report PDF
+FinalReport_Group_020_027.pdf
